@@ -1,0 +1,9 @@
+# Fichiers personnels de l'ancien système académique : ne jamais les publier.
+uploads/
+
+# Dépendances locales inutilisées par le site statique, remplacées par un CDN.
+bootstrap-5.3.8/
+jquery-4.0.0.min.js
+
+# GitHub Pages ne peut pas exécuter le code PHP de l'ancienne application.
+*.php
